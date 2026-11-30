@@ -1,0 +1,26 @@
+{
+  "name": "ssh-mcp",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "A local SSH MCP starter using OpenSSH host aliases",
+  "engines": {
+    "node": ">=20"
+  },
+  "files": [
+    "src/",
+    "hosts.example.json",
+    "README.md"
+  ],
+  "scripts": {
+    "start": "node src/server.mjs",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/server": "^2.4.0",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@modelcontextprotocol/client": "^2.4.0"
+  }
+}

@@ -1,0 +1,15 @@
+node_modules/
+hosts.json
+hosts.local.json
+servers.json
+.env
+.env.*
+.ssh/
+known_hosts*
+id_*
+*.pem
+*.key
+*.p12
+*.log
+*.tgz
+.DS_Store
